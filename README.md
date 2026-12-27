@@ -2,6 +2,12 @@
 
 A responsive, single-page developer portfolio for Guillmar Reyes. The site presents selected GitHub projects, technical skills, social links, and a simple contact call-to-action in a warm editorial visual style.
 
+## Live site
+
+View the deployed portfolio on GitHub Pages:
+
+**[guillmar6.github.io/portfolio](https://guillmar6.github.io/portfolio/)**
+
 ## Features
 
 - Responsive layout for desktop, tablet, and mobile screens
@@ -38,6 +44,14 @@ python -m http.server 8000
 ```
 
 Then visit `http://localhost:8000`.
+
+## Deployment
+
+This portfolio is hosted with **GitHub Pages** from the `portfolio` repository. Changes pushed to the published branch are served at:
+
+`https://guillmar6.github.io/portfolio/`
+
+Because the project is a static site, GitHub Pages serves `index.html` directly and does not require a build command or package installation.
 
 ## Customize the site
 
